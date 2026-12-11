@@ -15,7 +15,6 @@ queue_rules:
   - name: dependencies
     queue_conditions:
       - base=main
-      - label!=manual merge
       - author = dependabot[bot]
     merge_method: fast-forward
     batch_size: 7
@@ -23,7 +22,6 @@ queue_rules:
   - name: default
     queue_conditions:
       - base=main
-      - label!=manual merge
     commit_message_format:
       title: pr-title
       body: pr-body
